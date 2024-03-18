@@ -1,6 +1,6 @@
 # 소개
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6MIGz_mOLaSNnV94vNuUlMvmt4eQTQTt17Vl2WeO2cQ&s)
-## 목적
+## 이 위키의 목적
 SBS의 신입사원을 위한 FFmpeg 교재입니다.
 
 ## FFmpeg이란?
