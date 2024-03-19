@@ -11,7 +11,8 @@ ffmpeg.exe -i input.mpg -c:v h264 -c:a pcm_s16le output.mp4
 위에서 `-i input.mpg`는 `input.mpg` 파일을 입력받으라는 뜻입니다.  
 `-c:v h264`는 codec:video라는 뜻이며, 비디오 코덱으로 h264 코덱을 사용하겠다는 뜻입니다.  
 `-c:a pcm_s16le`는 codec:audio라는 뜻이며, 오디오 코덱으로 pcm_16le를 사용하겠다는 뜻입니다.  
-마지막 `output.mp4`는 출력 대상이 `output.mp4`라는 뜻입니다.
+마지막 `output.mp4`는 출력 대상이 `output.mp4`라는 뜻입니다.  
+각 옵션들에 대해서는 영역만 지켜진다면 그 영역 내에서는 순서가 바뀌어도 상관없습니다.
 
 ## 목표
 다음과 같이 복잡한 구문을 작성하는 것이 최종 목표입니다.
